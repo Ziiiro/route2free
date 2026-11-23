@@ -76,3 +76,42 @@ payload:
   - DOMAIN-SUFFIX,cdninstagram.com
   - DOMAIN-SUFFIX,whatsapp.com
   - DOMAIN-SUFFIX,whatsapp.net  
+
+  # ===== 核心：Agent / Code Assist API（必备）=====
+  - DOMAIN,cloudcode-pa.googleapis.com          # 生产端点，模型推理主通道
+  - DOMAIN,daily-cloudcode-pa.googleapis.com    # 部分版本 language_server 写死的端点，漏了就登录卡住
+  - DOMAIN,cloudaicompanion.googleapis.com
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,aiplatform.googleapis.com            # Vertex / Agent Platform
+  - DOMAIN,generativelanguage.googleapis.com    # Antigravity CLI / SDK 走 Gemini API 时必经
+  # ===== 产品域 =====
+  - DOMAIN-SUFFIX,antigravity.google            # 含 docs/download/www 子域
+  - DOMAIN,antigravity-unleash.goog             # 特性开关（Sukka 清单）
+  # ===== 登录链：必须和上面同一出口 =====
+  - DOMAIN,accounts.google.com
+  - DOMAIN,oauth2.googleapis.com
+  - DOMAIN,www.googleapis.com
+  - DOMAIN,openidconnect.googleapis.com
+  - DOMAIN,people.googleapis.com
+  - DOMAIN,securetoken.googleapis.com
+  - DOMAIN,lh3.googleusercontent.com
+  - DOMAIN,lh5.googleusercontent.com
+  - DOMAIN,ssl.gstatic.com
+  - DOMAIN,www.gstatic.com
+  # ===== 更新 / 下载 =====
+  - DOMAIN,edgedl.me.gvt1.com                   # CLI 二进制更新
+  - DOMAIN,storage.googleapis.com
+  # ===== 可选：AI Studio / Gemini 网页（同账号同出口，防会话出口不一致）=====
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN,ai.google.dev
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  # ===== 进程兜底：需开 TUN，放在 GEOIP/MATCH 之前 =====
+  # Windows：新版语言服务叫 language_server.exe，旧版叫 language_server_windows_x64.exe，两个都写
+  - PROCESS-NAME,Antigravity.exe
+  - PROCESS-NAME,language_server.exe
+  - PROCESS-NAME,language_server_windows_x64.exe
+  # macOS / Linux
+  - PROCESS-NAME,language_server_macos_arm
+  - PROCESS-NAME,language_server_macos
+  - PROCESS-NAME,language_server_linux_x64  
