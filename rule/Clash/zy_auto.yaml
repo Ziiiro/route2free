@@ -281,3 +281,49 @@ payload:
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,saasexch.com
   - DOMAIN-SUFFIX,appsflayer.com
+
+  # ===== WhatsApp + LINE（2026-11-27 维护）=====
+  # WhatsApp 核心
+  - DOMAIN-SUFFIX,whatsapp.com        # 含 web/api/business 子域
+  - DOMAIN-SUFFIX,whatsapp.net        # 聊天服务器 e1-e16、媒体 media-*.cdn、mmg
+  - DOMAIN-SUFFIX,wa.me               # 短链接
+  - DOMAIN-SUFFIX,fbcdn.net           # Meta 共享 CDN：whatsapp-cdn-* 在 fbcdn 上（FB/IG 共用）
+  - DOMAIN-SUFFIX,whatsappbrand.com   # 品牌站，可选
+  # LINE 核心
+  - DOMAIN-SUFFIX,line.me
+  - DOMAIN-SUFFIX,lin.ee
+  - DOMAIN-SUFFIX,line-apps.com
+  - DOMAIN-SUFFIX,line-scdn.net       # 媒体/头像/贴图 CDN
+  - DOMAIN-SUFFIX,line-cdn.net
+  - DOMAIN-SUFFIX,line.naver.jp
+  - DOMAIN-SUFFIX,linecorp.com
+  - DOMAIN-SUFFIX,line-pc.com         # 桌面版
+  # LINE 可选：周边服务
+  - DOMAIN-SUFFIX,line.biz
+  - DOMAIN-SUFFIX,nhncorp.jp
+  - DOMAIN-SUFFIX,linefriends.com
+  - DOMAIN-SUFFIX,linetv.tw
+  - DOMAIN-SUFFIX,linegame.jp
+  - DOMAIN-SUFFIX,linemyshop.com
+  - DOMAIN-SUFFIX,gcld-line.com
+  # LINE IP 兜底（经典清单服务器段，通话/IP 直连用，可能漂移）
+  - IP-CIDR,103.2.28.0/22,no-resolve
+  - IP-CIDR,119.235.224.0/21,no-resolve
+  - IP-CIDR,119.235.232.0/23,no-resolve
+  - IP-CIDR,119.235.235.0/24,no-resolve
+  - IP-CIDR,119.235.236.0/23,no-resolve
+  - IP-CIDR,125.6.146.0/24,no-resolve
+  - IP-CIDR,125.6.149.0/24,no-resolve
+  - IP-CIDR,125.6.190.0/24,no-resolve
+  - IP-CIDR,125.209.208.0/20,no-resolve
+  - IP-CIDR,203.104.103.0/24,no-resolve
+  - IP-CIDR,203.104.128.0/20,no-resolve
+  - IP-CIDR,203.174.66.64/26,no-resolve
+  - IP-CIDR,203.174.77.0/24,no-resolve
+  # 进程/包名兜底：需开 TUN（通话媒体走 UDP/IP 直连，域名抓不全）
+  - PROCESS-NAME,WhatsApp.exe
+  - PROCESS-NAME,WhatsApp
+  - PROCESS-NAME,LINE.exe
+  - PROCESS-NAME,com.whatsapp
+  - PROCESS-NAME,com.whatsapp.w4b
+  - PROCESS-NAME,jp.naver.line.android

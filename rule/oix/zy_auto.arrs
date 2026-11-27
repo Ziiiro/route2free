@@ -30,6 +30,7 @@ name = ZY_auto
 2, line.biz
 2, line.me
 2, line.naver.jp
+2, line-pc.com
 2, linecorp.com
 2, linefriends.com
 2, linefriends.com.tw
@@ -64,6 +65,8 @@ name = ZY_auto
 2, whatsapp.biz
 2, whatsapp.com
 2, whatsapp.net
+2, wa.me
+2, whatsappbrand.com
 3, whatsapp
 0, 158.85.224.160/27
 0, 158.85.46.128/27

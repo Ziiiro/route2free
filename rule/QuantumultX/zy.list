@@ -60,3 +60,39 @@ HOST-SUFFIX, coinbaseusercontent.com,zy
 HOST-SUFFIX, coinbasewallet.com,zy
 HOST-SUFFIX, cb.id,zy
 HOST-SUFFIX, base.org,zy
+
+# WhatsApp + LINE（2026-11-27 维护）
+HOST-SUFFIX,whatsapp.com,zy
+HOST-SUFFIX,whatsapp.net,zy
+HOST-SUFFIX,wa.me,zy
+HOST-SUFFIX,fbcdn.net,zy
+HOST-SUFFIX,whatsappbrand.com,zy
+HOST-SUFFIX,line.me,zy
+HOST-SUFFIX,lin.ee,zy
+HOST-SUFFIX,line-apps.com,zy
+HOST-SUFFIX,line-scdn.net,zy
+HOST-SUFFIX,line-cdn.net,zy
+HOST-SUFFIX,line.naver.jp,zy
+HOST-SUFFIX,linecorp.com,zy
+HOST-SUFFIX,line-pc.com,zy
+HOST-SUFFIX,line.biz,zy
+HOST-SUFFIX,nhncorp.jp,zy
+HOST-SUFFIX,linefriends.com,zy
+HOST-SUFFIX,linetv.tw,zy
+HOST-SUFFIX,linegame.jp,zy
+HOST-SUFFIX,linemyshop.com,zy
+HOST-SUFFIX,gcld-line.com,zy
+# LINE IP 兜底（经典清单服务器段，可能漂移）
+IP-CIDR,103.2.28.0/22,zy
+IP-CIDR,119.235.224.0/21,zy
+IP-CIDR,119.235.232.0/23,zy
+IP-CIDR,119.235.235.0/24,zy
+IP-CIDR,119.235.236.0/23,zy
+IP-CIDR,125.6.146.0/24,zy
+IP-CIDR,125.6.149.0/24,zy
+IP-CIDR,125.6.190.0/24,zy
+IP-CIDR,125.209.208.0/20,zy
+IP-CIDR,203.104.103.0/24,zy
+IP-CIDR,203.104.128.0/20,zy
+IP-CIDR,203.174.66.64/26,zy
+IP-CIDR,203.174.77.0/24,zy
