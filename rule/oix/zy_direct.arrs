@@ -22,3 +22,13 @@ name = ZY_Direct
 2,rjj.cc
 2,newcli.com
 2,k3.cn
+
+# --- 以下由 Clash/zy_direct.yaml 同步补缺（2026-11-27） ---
+2, ibkr.com
+2, interactivebrokers.com
+2, interactivebrokers.com.hk
+2, interactivebrokers.co.jp
+2, interactivebrokers.ca
+2, interactivebrokers.co.uk
+
+2, foxcoding.ai

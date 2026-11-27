@@ -1,8 +1,8 @@
 # NAME: ZY_auto
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ZY加速策略空白模板（随时可填）
-# RULES: 0
-# SKIPPED: 0
+# RULES: 253
+# SKIPPED: 14
 
 # --- 在下方按需添加你的加速规则 ---
 # 格式参考：
@@ -208,3 +208,128 @@ name = ZY_auto
 4, 43.132.106.6/32
 4, 43.132.106.8/32
 4, 43.132.138.67/32
+
+# --- 以下由 Clash/zy_auto.yaml 同步补缺（2026-11-27）；已有的 LINE/WhatsApp/Futu 段落未动 ---
+
+# NAME: Bybit Optimized
+# AUTHOR: U0hZiY
+# UPDATED: 2025-09-05
+# DESC: Optimized Bybit rules with latest domains (converted to Clash classical list)
+2, githubusercontent
+
+# Specific domains
+1, monitor-frontend-collector.a.bybit-aws.com
+1, api3.bybit.biz
+1, www.bybits.org
+
+# Main domain suffixes
+2, bybit.com
+2, bybit.biz
+2, bybdc6.com
+2, byabcde.com
+2, byapps.net
+2, byd3c3.com
+
+# Additional Bybit related domains
+2, bybit.cloud
+2, bybit.global
+2, bybit.co.kr
+2, bybit.com.br
+2, bybitapi.com
+2, bybit.net
+2, bybits.org
+2, appsflyersdk.com
+2, geetest.com
+
+# User-Agent rules for mobile app
+# Process rules for mobile app (backup)
+# PROCESS-NAME,com.bybit.app
+# PROCESS-NAME,com.bybit.global
+# NAME: HK_Broker
+# DESC: HK/US broker services for Futu, Moomoo, Longbridge, Tiger Brokers, Snowball X, Interactive Brokers, and Schwab
+# Futu - regional, business, trading, and static assets
+# Moomoo - app and account services
+# Futu / Moomoo - attribution and push related endpoints
+# Futu / Moomoo - exact API, quote, trading, support, and download endpoints
+# Futu / Moomoo - CIDR ranges, mostly trading, quotes, and app backend endpoints
+# Futu / Moomoo - single host endpoints
+# Longbridge - API endpoints and root domains
+2, lbctrl.com
+2, lbkrs.com
+2, api.lbkrs.com
+2, api-gl.lbkrs.com
+2, wbrks.com
+
+# Longbridge - official domains and app services
+2, longbridge.app
+2, longbridge.cloud
+2, longbridge.com
+2, longbridge.global
+2, longbridge.hk
+2, longbridge.sg
+2, longbridgeapp.com
+2, longbridgehk.com
+2, longportapp.cn
+2, longportapp.com
+
+# Longbridge - exact quote, trade, and OpenAPI endpoints
+1, quote.longbridge.global
+1, trade.longportapp.com
+1, openapi.longbridge.com
+1, openapi-quote.longbridge.com
+1, openapi-trade.longbridge.com
+1, openapi.longbridge.cn
+1, openapi-quote.longbridge.cn
+1, openapi-trade.longbridge.cn
+
+# Tiger Brokers - official domains
+2, itiger.com
+2, itigerup.com
+2, tigerbrokers.com
+2, tigerbrokers.com.hk
+2, tigerbrokers.net
+2, tigerbrokers.nz
+2, tigerfintech.com
+2, skytigris.cn
+2, skytigris.com
+2, tradeup.com
+2, iotaskyt.com
+2, itigergrowtha.com
+2, tigrdw.com
+
+# Tiger Brokers - community and legacy domains
+2, laohu8.com
+2, tigerbbs.cn
+2, tigerbbs.com
+2, xiaohu8.com
+2, zhijianfengyi.cn
+2, zhijianfengyi.com
+
+# # Snowball X / Snowball Securities - official and OpenAPI endpoints
+# # Interactive Brokers
+# # US brokers - Schwab
+2, hkjc.com
+2, igoofish.com
+2, ingoofish.com
+2, github.com
+2, tradingview.com
+2, toonily.com
+2, comic18j.vip
+2, binance.com
+2, binance.me
+2, binance.cloud
+2, bntrace.com
+2, bnappzh.co
+2, bnbzh.ac
+2, bnbstatic.com
+2, saasexch.com
+2, appsflayer.com
+
+# ===== WhatsApp + LINE（2026-11-27 维护）=====
+# WhatsApp 核心
+2, fbcdn.net
+
+# LINE 核心
+# LINE 可选：周边服务
+# LINE IP 兜底（经典清单服务器段，通话/IP 直连用，可能漂移）
+4, 203.104.128.0/20

@@ -1,8 +1,8 @@
 # NAME: ZY
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ZY加速策略空白模板（随时可填）
-# RULES: 0
-# SKIPPED: 0
+# RULES: 112
+# SKIPPED: 16
 
 # --- 在下方按需添加你的加速规则 ---
 # 格式参考：
@@ -27,3 +27,140 @@ name = ZY
 2, reddituploads.com.cdn-cf.dropbox.com
 
 2,homedepot.com
+
+# --- 以下由 Clash/zy.yaml 同步（2026-11-27）；PROCESS-NAME/USER-AGENT 在 oix 无对应类型，已跳过 ---
+
+2, vodafone.de
+
+# Coinbase domains
+2, coinbase.com
+2, coinbase.co
+2, coinbasestatic.com
+2, coinbaseusercontent.com
+2, coinbasewallet.com
+2, cb.id
+2, base.org
+1, lf16-effectcdn.byteeffecttos-g.com
+1, lf16-pkgcdn.pitaya-clientai.com
+1, p16-tiktokcdn-com.akamaized.net
+1, trae-api-sg.mchost.guru
+2, bytedapm.com
+2, bytegecko-i18n.com
+2, byteintlapi.com
+2, byteoversea.com
+2, capcut.com
+2, ibytedtos.com
+2, ibyteimg.com
+2, ipstatp.com
+2, isnssdk.com
+2, marscode.com
+2, muscdn.com
+2, musical.ly
+2, sgpstatp.com
+2, snssdk.com
+2, tik-tokapi.com
+2, tiktok.com
+2, tiktokcdn-us.com
+2, tiktokcdn.com
+2, tiktokd.net
+2, tiktokd.org
+2, tiktokmusic.app
+2, tiktokv.com
+2, tiktokv.us
+2, trae.ai
+2, ttwebview.com
+
+# Keywords
+3, musical.ly
+3, tiktok
+
+# User-Agent
+# --- Muse 核心（必加） ---
+2, muse.ai
+2, metaaivm.com
+2, meta.ai
+2, meta.com
+
+# --- 登录一致性（建议加，防地区判定不一致） ---
+2, facebook.com
+2, fbcdn.net
+2, instagram.com
+2, cdninstagram.com
+2, whatsapp.com
+2, whatsapp.net
+
+# ===== 核心：Agent / Code Assist API（必备）=====
+1, cloudcode-pa.googleapis.com
+1, daily-cloudcode-pa.googleapis.com
+1, cloudaicompanion.googleapis.com
+1, aicode.googleapis.com
+1, aiplatform.googleapis.com
+1, generativelanguage.googleapis.com
+
+# ===== 产品域 =====
+2, antigravity.google
+1, antigravity-unleash.goog
+
+# ===== 登录链：必须和上面同一出口 =====
+1, accounts.google.com
+1, oauth2.googleapis.com
+1, www.googleapis.com
+1, openidconnect.googleapis.com
+1, people.googleapis.com
+1, securetoken.googleapis.com
+1, lh3.googleusercontent.com
+1, lh5.googleusercontent.com
+1, ssl.gstatic.com
+1, www.gstatic.com
+
+# ===== 更新 / 下载 =====
+1, edgedl.me.gvt1.com
+1, storage.googleapis.com
+
+# ===== 可选：AI Studio / Gemini 网页（同账号同出口，防会话出口不一致）=====
+2, aistudio.google.com
+1, ai.google.dev
+2, gemini.google.com
+2, makersuite.google.com
+
+# ===== 进程兜底：需开 TUN，放在 GEOIP/MATCH 之前 =====
+# Windows：新版语言服务叫 language_server.exe，旧版叫 language_server_windows_x64.exe，两个都写
+# macOS / Linux
+# ===== WhatsApp + LINE（2026-11-27 维护）=====
+# WhatsApp：whatsapp.com / whatsapp.net / fbcdn.net 已在上方 Muse 登录一致性段落，这里只补缺
+2, wa.me
+2, whatsappbrand.com
+
+# LINE 核心
+2, line.me
+2, lin.ee
+2, line-apps.com
+2, line-scdn.net
+2, line-cdn.net
+2, line.naver.jp
+2, linecorp.com
+2, line-pc.com
+
+# LINE 可选：周边服务
+2, line.biz
+2, nhncorp.jp
+2, linefriends.com
+2, linetv.tw
+2, linegame.jp
+2, linemyshop.com
+2, gcld-line.com
+
+# LINE IP 兜底（经典清单服务器段，通话/IP 直连用，可能漂移）
+4, 103.2.28.0/22
+4, 119.235.224.0/21
+4, 119.235.232.0/23
+4, 119.235.235.0/24
+4, 119.235.236.0/23
+4, 125.6.146.0/24
+4, 125.6.149.0/24
+4, 125.6.190.0/24
+4, 125.209.208.0/20
+4, 203.104.103.0/24
+4, 203.104.128.0/20
+4, 203.174.66.64/26
+4, 203.174.77.0/24

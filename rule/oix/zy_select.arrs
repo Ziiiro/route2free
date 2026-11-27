@@ -1,0 +1,11 @@
+# NAME: ZY_Select
+# GENERATED-FOR: Anywhere Routing Rule Set
+# DESCRIPTION: 与 Clash/zy_select.yaml 对应
+
+name = ZY_Select
+
+# --- 由 Clash/zy_select.yaml 同步（2026-11-27 新建） ---
+
+2, ingoofish.com
+2, igoofish.com
+2, v2ex.com
