@@ -20,6 +20,44 @@ name = ZY_auto
 
 # WhatsApp / LINE 已集中到 zy.arrs，本文件不重复（避免两个 provider 打架）
 
+
+# NAME: Bybit Optimized
+# AUTHOR: U0hZiY
+# UPDATED: 2025-09-05
+# DESC: Optimized Bybit rules with latest domains (converted to Clash classical list)
+2, githubusercontent
+
+# Specific domains
+1, monitor-frontend-collector.a.bybit-aws.com
+1, api3.bybit.biz
+1, www.bybits.org
+
+# Main domain suffixes
+2, bybit.com
+2, bybit.biz
+2, bybdc6.com
+2, byabcde.com
+2, byapps.net
+2, byd3c3.com
+
+# Additional Bybit related domains
+2, bybit.cloud
+2, bybit.global
+2, bybit.co.kr
+2, bybit.com.br
+2, bybitapi.com
+2, bybit.net
+2, bybits.org
+2, appsflyersdk.com
+2, geetest.com
+
+# User-Agent rules for mobile app
+# Process rules for mobile app (backup)
+# PROCESS-NAME,com.bybit.app
+# PROCESS-NAME,com.bybit.global
+
+# NAME: HK_Broker
+# DESC: HK/US broker services for Futu, Moomoo, Longbridge, Tiger Brokers, Snowball X, Interactive Brokers, and Schwab
 # futu
 2, futu.com
 2, futu.cn
@@ -149,50 +187,7 @@ name = ZY_auto
 4, 43.132.106.8/32
 4, 43.132.138.67/32
 
-# --- 以下由 Clash/zy_auto.yaml 同步补缺（2026-11-27）；已有的 LINE/WhatsApp/Futu 段落未动 ---
 
-# NAME: Bybit Optimized
-# AUTHOR: U0hZiY
-# UPDATED: 2025-09-05
-# DESC: Optimized Bybit rules with latest domains (converted to Clash classical list)
-2, githubusercontent
-
-# Specific domains
-1, monitor-frontend-collector.a.bybit-aws.com
-1, api3.bybit.biz
-1, www.bybits.org
-
-# Main domain suffixes
-2, bybit.com
-2, bybit.biz
-2, bybdc6.com
-2, byabcde.com
-2, byapps.net
-2, byd3c3.com
-
-# Additional Bybit related domains
-2, bybit.cloud
-2, bybit.global
-2, bybit.co.kr
-2, bybit.com.br
-2, bybitapi.com
-2, bybit.net
-2, bybits.org
-2, appsflyersdk.com
-2, geetest.com
-
-# User-Agent rules for mobile app
-# Process rules for mobile app (backup)
-# PROCESS-NAME,com.bybit.app
-# PROCESS-NAME,com.bybit.global
-# NAME: HK_Broker
-# DESC: HK/US broker services for Futu, Moomoo, Longbridge, Tiger Brokers, Snowball X, Interactive Brokers, and Schwab
-# Futu - regional, business, trading, and static assets
-# Moomoo - app and account services
-# Futu / Moomoo - attribution and push related endpoints
-# Futu / Moomoo - exact API, quote, trading, support, and download endpoints
-# Futu / Moomoo - CIDR ranges, mostly trading, quotes, and app backend endpoints
-# Futu / Moomoo - single host endpoints
 # Longbridge - API endpoints and root domains
 2, lbctrl.com
 2, lbkrs.com

@@ -17,20 +17,9 @@
 # 4, 91.108.4.0/22, zy.arrs         # [类型4-IP段匹配]：直接匹配目标服务器的 IP 地址范围(此为 Telegram 常用IP段)
 
 name = ZY
-2, redd.it
-2, reddit.com
-2, redditmail.com
-2, redditmedia.com
-2, redditstatic.com
-2, reddituploads.com
-2, reddituploads.com.cdn-cf.behance.net
-2, reddituploads.com.cdn-cf.dropbox.com
-
-2,homedepot.com
-
-# --- 以下由 Clash/zy.yaml 同步（2026-11-27）；PROCESS-NAME/USER-AGENT 在 oix 无对应类型，已跳过 ---
 
 2, vodafone.de
+2, homedepot.com
 
 # Coinbase domains
 2, coinbase.com
@@ -164,3 +153,14 @@ name = ZY
 4, 203.104.128.0/20
 4, 203.174.66.64/26
 4, 203.174.77.0/24
+
+# 进程/包名兜底：需开 TUN（通话媒体走 UDP/IP 直连，域名抓不全）
+# Reddit（原 oix 独有，已互通）
+2, redd.it
+2, reddit.com
+2, redditmail.com
+2, redditmedia.com
+2, redditstatic.com
+2, reddituploads.com
+2, reddituploads.com.cdn-cf.behance.net
+2, reddituploads.com.cdn-cf.dropbox.com

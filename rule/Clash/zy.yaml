@@ -158,3 +158,13 @@ payload:
   - PROCESS-NAME,com.whatsapp
   - PROCESS-NAME,com.whatsapp.w4b
   - PROCESS-NAME,jp.naver.line.android
+
+  # Reddit（原 oix 独有，已互通）
+  - DOMAIN-SUFFIX,redd.it
+  - DOMAIN-SUFFIX,reddit.com
+  - DOMAIN-SUFFIX,redditmail.com
+  - DOMAIN-SUFFIX,redditmedia.com
+  - DOMAIN-SUFFIX,redditstatic.com
+  - DOMAIN-SUFFIX,reddituploads.com
+  - DOMAIN-SUFFIX,reddituploads.com.cdn-cf.behance.net
+  - DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com
