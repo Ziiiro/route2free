@@ -55,6 +55,7 @@ payload:
   - DOMAIN-SUFFIX,tiktokv.us
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-SUFFIX,ttwebview.com
+  - DOMAIN,reqhfg-launches.appsflyersdk.com
 
     # Keywords
   - DOMAIN-KEYWORD,musical.ly
