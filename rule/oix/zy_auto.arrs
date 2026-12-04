@@ -1,8 +1,8 @@
 # NAME: ZY_auto
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: ZY加速策略空白模板（随时可填）
-# RULES: 194
-# SKIPPED: 14
+# RULES: 220
+# SKIPPED: 11
 
 # --- 在下方按需添加你的加速规则 ---
 # 格式参考：
@@ -264,3 +264,24 @@ name = ZY_auto
 2, bnbstatic.com
 2, saasexch.com
 2, appsflayer.com
+2, teams.microsoft.com
+2, teams.live.com
+2, skype.com
+2, microsoft.com
+2, microsoftonline.com
+2, office.com
+2, office.net
+2, live.com
+2, lync.com
+2, teams.cloud.microsoft
+2, cloud.microsoft
+2, microsoftteams.com
+2, microsoft365.com
+2, msauth.net
+2, msftauth.net
+2, msauthimages.net
+2, msftauthimages.net
+2, sharepoint.com
+2, sharepointonline.com
+2, onedrive.com
+2, mediaservices.windows.net
